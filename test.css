@@ -1,0 +1,106 @@
+body {
+  background-color: rgb(77, 51, 51);
+  margin: 0;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgba(165, 42, 73, 0.427);
+  flex-direction: rows;
+}
+.logo {
+  display: flex;
+  gap: 20px;
+  color: rgb(179, 172, 172);
+}
+.coffee {
+  height: 50px;
+  align-items: center;
+  margin-left: 20px;
+}
+.navbar {
+  display: flex;
+  padding-right: 30px;
+  gap: 30px;
+}
+
+a {
+  text-decoration: none;
+  color: rgb(179, 172, 172);
+  font-size: 20px;
+  font-weight: 100px;
+}
+.Main {
+  background-image: url(https://images.unsplash.com/photo-1506619216599-9d16d0903dfd?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Y29mZmVlfGVufDB8MHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60w=2000);
+  height: 100vh;
+  font-weight: 600;
+  font-size: 20px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  color: rgb(226, 199, 102);
+  background-attachment: fixed;
+}
+button {
+  padding: 15px 40px;
+  color: black;
+  border: none;
+  border-radius: 10px;
+  background-color: rgb(221, 188, 58);
+  font-size: 20px;
+  margin-top: 20px;
+  font-weight: 800;
+}
+.sec2 {
+  background-color: beige;
+  padding: 5% 20%;
+}
+.menuu {
+  margin-top: 100px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  justify-content: center;
+  align-items: center;
+  column-gap: 50px;
+}
+.menu1 {
+  background-color: white;
+  border-radius: 10px;
+  padding: 20px 15px;
+}
+.title {
+  border-bottom: 1px solid rgb(221, 188, 58);
+  padding: 10px 0px;
+}
+
+.container-type {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.container-info {
+  padding: 10px 0px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  border-bottom: 1px solid grey;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.container-info2 {
+  padding: 10px 0px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
